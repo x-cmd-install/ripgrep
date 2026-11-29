@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 70,406 · **Forks**: 3,469 · **Open issues**: 1,849 · **Contributors**: 499
+- **Stars**: 70,518 · **Forks**: 3,484 · **Open issues**: 1,851 · **Contributors**: 499
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 655 · **Open PRs**: 5 · **Closed issues**: 1772 · **Open issues**: 77 · **Commits**: 2381
+- **Releases**: 76 · **Merged PRs**: 655 · **Open PRs**: 6 · **Closed issues**: 1772 · **Open issues**: 79 · **Commits**: 2381
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 27 | 5 | 10 | 5 | 74 |
-| last60d | 2026-09-29 | 1 | 50 | 5 | 15 | 5 | 90 |
-| 90d | 2026-08-30 | 1 | 60 | 5 | 22 | 5 | 90 |
-| last180d | 2026-06-01 | 2 | 93 | 5 | 46 | 7 | 154 |
-| 360d | 2025-12-03 | 2 | 111 | 5 | 90 | 10 | 169 |
-| last720d | 2024-12-08 | 4 | 146 | 5 | 201 | 12 | 332 |
+| 30d | 2026-10-30 | 1 | 27 | 6 | 10 | 7 | 74 |
+| last60d | 2026-09-30 | 1 | 50 | 6 | 15 | 7 | 90 |
+| 90d | 2026-08-31 | 1 | 60 | 6 | 22 | 7 | 90 |
+| last180d | 2026-06-02 | 2 | 93 | 6 | 45 | 9 | 150 |
+| 360d | 2025-12-04 | 2 | 111 | 6 | 88 | 12 | 169 |
+| last720d | 2024-12-09 | 4 | 146 | 6 | 201 | 14 | 332 |
 
 ## Release assets
 
@@ -103,25 +103,6 @@ Lowest-scoring checks:
 | [ripgrep_16.0.0-1_amd64.deb](https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep_16.0.0-1_amd64.deb) | 1.6 MiB | `runtime/deb/amd64` |
 | [ripgrep_16.0.0-1_amd64.deb.sha256](https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep_16.0.0-1_amd64.deb.sha256) | 93 B | `other` |
 
-## Distribution status
-
-Reported by **176** distros on [repology.org](https://repology.org/project/ripgrep). **38** are ✅ on the latest upstream release, **123** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `15.2.0` | ⚠️ outdated |
-| Debian 14 | `15.2.0` | ⚠️ outdated |
-| Debian 13 | `14.1.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `15.1.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `14.1.0` | ⚠️ outdated |
-| Arch | `16.0.0` | ✅ latest |
-| Homebrew | `16.0.0` | ✅ latest |
-| Fedora rawhide | `15.2.0` | ⚠️ outdated |
-| Nix unstable | `15.2.0` | ⚠️ outdated |
-| Void | `16.0.0` | ✅ latest |
-| Alpine edge | `16.0.0` | ✅ latest |
-| openSUSE Tumbleweed | `15.2.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for ripgrep lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ripgrep` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -131,4 +112,4 @@ Install metadata for ripgrep lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:17:51Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:58:16Z._
