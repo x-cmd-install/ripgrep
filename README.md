@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 71,239 · **Forks**: 3,127 · **Open issues**: 1,860 · **Contributors**: 499
+- **Stars**: 71,294 · **Forks**: 3,133 · **Open issues**: 1,860 · **Contributors**: 499
 
 ## Totals (cumulative)
 
-- **Releases**: 76 · **Merged PRs**: 655 · **Open PRs**: 26 · **Closed issues**: 1773 · **Open issues**: 87 · **Commits**: 2381
+- **Releases**: 76 · **Merged PRs**: 655 · **Open PRs**: 28 · **Closed issues**: 1773 · **Open issues**: 87 · **Commits**: 2381
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 1 | 25 | 1 | 14 | 0 |
-| last60d | 2026-10-23 | 1 | 31 | 25 | 11 | 15 | 74 |
-| 90d | 2026-09-23 | 1 | 53 | 25 | 16 | 15 | 90 |
-| last180d | 2026-06-25 | 2 | 90 | 26 | 44 | 16 | 135 |
-| 360d | 2025-12-27 | 2 | 109 | 26 | 83 | 20 | 167 |
-| last720d | 2025-01-01 | 4 | 145 | 26 | 196 | 22 | 331 |
+| 30d | 2026-11-23 | 0 | 0 | 24 | 1 | 13 | 0 |
+| last60d | 2026-10-24 | 1 | 31 | 27 | 11 | 15 | 74 |
+| 90d | 2026-09-24 | 1 | 52 | 27 | 16 | 15 | 90 |
+| last180d | 2026-06-26 | 2 | 90 | 28 | 42 | 16 | 135 |
+| 360d | 2025-12-28 | 2 | 109 | 28 | 83 | 20 | 167 |
+| last720d | 2025-01-02 | 4 | 145 | 28 | 194 | 22 | 331 |
 
 ## Release assets
 
@@ -112,4 +112,4 @@ Install metadata for ripgrep lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:53:18Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:49:43Z._
