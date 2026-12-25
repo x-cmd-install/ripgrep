@@ -47,22 +47,22 @@ x install ripgrep
 
 ## 流行度
 
-- **Star**: 71,202 · **Fork**: 3,114 · **开放 issue**: 1,861 · **贡献者**: 500
+- **Star**: 71,229 · **Fork**: 3,119 · **开放 issue**: 1,861 · **贡献者**: 500
 
 ## 累计统计
 
-- **发布数**: 76 · **已合并 PR**: 656 · **开放 PR**: 28 · **已关闭 issue**: 1773 · **开放 issue**: 88 · **提交数**: 2382
+- **发布数**: 76 · **已合并 PR**: 656 · **开放 PR**: 32 · **已关闭 issue**: 1773 · **开放 issue**: 88 · **提交数**: 2382
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 1 | 24 | 1 | 14 | 1 |
-| last60d | 2026-10-25 | 1 | 30 | 27 | 11 | 16 | 75 |
-| 90d | 2026-09-25 | 1 | 51 | 27 | 16 | 16 | 91 |
-| last180d | 2026-06-27 | 2 | 91 | 28 | 42 | 17 | 136 |
-| 360d | 2025-12-29 | 2 | 110 | 28 | 83 | 21 | 168 |
-| last720d | 2025-01-03 | 4 | 146 | 28 | 193 | 23 | 332 |
+| 30d | 2026-11-25 | 0 | 1 | 26 | 1 | 12 | 1 |
+| last60d | 2026-10-26 | 1 | 29 | 31 | 11 | 16 | 75 |
+| 90d | 2026-09-26 | 1 | 51 | 31 | 16 | 16 | 91 |
+| last180d | 2026-06-28 | 2 | 90 | 32 | 42 | 17 | 136 |
+| 360d | 2025-12-30 | 2 | 110 | 32 | 83 | 21 | 168 |
+| last720d | 2025-01-04 | 4 | 146 | 32 | 193 | 23 | 332 |
 
 ## Release 资产
 
@@ -103,6 +103,25 @@ x install ripgrep
 | [ripgrep_16.0.0-1_amd64.deb](https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep_16.0.0-1_amd64.deb) | 1.6 MiB | `runtime/deb/amd64` |
 | [ripgrep_16.0.0-1_amd64.deb.sha256](https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep_16.0.0-1_amd64.deb.sha256) | 93 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/ripgrep) 上共有 **177** 个发行版报告此项目。**63** 个 ✅ 已是最新上游版本，**97** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `16.0.0` | ✅ latest |
+| Debian 14 | `16.0.0` | ✅ latest |
+| Debian 13 | `14.1.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `15.1.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `14.1.0` | ⚠️ outdated |
+| Arch | `16.0.0` | ✅ latest |
+| Homebrew | `16.0.0` | ✅ latest |
+| Fedora rawhide | `15.2.0` | ⚠️ outdated |
+| Nix unstable | `16.0.0` | ✅ latest |
+| Void | `16.0.0` | ✅ latest |
+| Alpine edge | `16.0.0` | ✅ latest |
+| openSUSE Tumbleweed | `16.0.0` | ✅ latest |
+
 ## 改进这些数据
 
 ripgrep 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `ripgrep` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -112,4 +131,4 @@ ripgrep 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T07:10:06Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:07:18Z._
